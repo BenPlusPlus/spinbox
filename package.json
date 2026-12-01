@@ -15,7 +15,7 @@
     "node": ">=24.3.0"
   },
   "dependencies": {
-    "music-metadata": "12.8.4",
+    "music-metadata": "12.8.5",
     "remix": "3.0.0-rc.5"
   },
   "devDependencies": {
